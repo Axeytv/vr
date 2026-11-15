@@ -4,6 +4,10 @@
   "twitch_gifters": [
     {
       "count": 5,
+      "name": "IndependentMisery"
+    },
+    {
+      "count": 5,
       "name": "fatbaptist"
     },
     {
@@ -37,10 +41,6 @@
     {
       "count": 10,
       "name": "VictheVictim"
-    },
-    {
-      "count": 20,
-      "name": "ciggiewastaken"
     }
   ]
 }
