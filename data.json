@@ -3,6 +3,10 @@
   "imageRev": 8,
   "twitch_gifters": [
     {
+      "count": 5,
+      "name": "zepherzarenaceus"
+    },
+    {
       "count": 10,
       "name": "IndependentMisery"
     },
@@ -37,10 +41,6 @@
     {
       "count": 5,
       "name": "briansbridge"
-    },
-    {
-      "count": 10,
-      "name": "VictheVictim"
     }
   ]
 }
