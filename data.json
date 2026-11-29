@@ -4,6 +4,10 @@
   "twitch_gifters": [
     {
       "count": 5,
+      "name": "CaptWolter"
+    },
+    {
+      "count": 5,
       "name": "eclair_dawnlight"
     },
     {
@@ -37,10 +41,6 @@
     {
       "count": 5,
       "name": "zepherzarenaceus"
-    },
-    {
-      "count": 10,
-      "name": "IndependentMisery"
     }
   ]
 }
