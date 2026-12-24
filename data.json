@@ -3,6 +3,14 @@
   "imageRev": 8,
   "twitch_gifters": [
     {
+      "count": 10,
+      "name": "BeastBossxx"
+    },
+    {
+      "count": 8,
+      "name": "Twitch"
+    },
+    {
       "count": 5,
       "name": "desertdwellr"
     },
@@ -33,14 +41,6 @@
     {
       "count": 10,
       "name": "Smikers"
-    },
-    {
-      "count": 5,
-      "name": "pkpanderp"
-    },
-    {
-      "count": 5,
-      "name": "Smallbacon"
     }
   ]
 }
